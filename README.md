@@ -1,7 +1,5 @@
-# 🏠 EDA House Pricing
-
-This project focuses on **Exploratory Data Analysis (EDA)** for a house pricing dataset.  
-The main goal is to understand data patterns, variable distributions, feature relationships, and key factors influencing house prices.
+#  Heart Disease
+This project mainly focused on creating predictive model, Our goals is to achieve the best recall
 
 ---
 
