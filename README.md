@@ -17,4 +17,3 @@ This project mainly focused on creating predictive model, Our goals is to achiev
 
 ## 👤 Author
 **Muhammad Rasyid Bomantoro Setya Putra**  
-This project is part of *Day 15* assignment in the Data Science program.
